@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="icon" href="icon.jpg">
+      <title>FreshFruits</title>
+      <link rel="stylesheet" href="style.css">
+      <link rel="stylesheet" href="menu.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <style> 
+         @media (max-width: 500px) {
+            body{
+              height: 100vh;
+            }
+    
+        }
+      </style>
+</head>
+<body>
+     <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+  <div class="icon-cart">
+    <a href="main.html"><i class="fa-solid fa-arrow-left"></i></a>
+    <h2>🛒 Your Cart</h2>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th>Product</th>
+        <th>Price (₹)</th>
+        <th>Quantity</th>
+        <th>Subtotal (₹)</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody id="cart-items"><tr>
+    <td data-label="Product">Apple</td>
+    <td data-label="Price">₹50</td>
+    <td data-label="Quantity">2</td>
+    <td data-label="Subtotal">₹100</td>
+    <td data-label="Action"><button class="remove-btn">Remove</button></td>
+  </tr></tbody>
+  </table>
+  <div class="total">
+        <h3 class="cart-total">Total: ₹<span id="cart-total">0</span></h3>
+        <button id="pay-button">Pay Now</button>
+      </div>
+  <script src="card.js">
+  </script>
+</body>
+</html>

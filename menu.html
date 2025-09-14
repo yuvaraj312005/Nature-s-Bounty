@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="icon.jpg">
+      <title>Freshruits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+</head>
+<body>
+     <script src="scrept.js"></script> 
+       <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <!-- nav -->
+    <header>
+    <div class="logo">fresh fruits</div>
+     <button class="menu-btn" onclick="toggleMenu()">☰</button>
+     <nav class="nav-links" id="navLinks">
+      <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="cart.html" id="cart-icon">🛒 Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+    <!-- product -->
+  <div class="container" id="menu">
+    <div class="fruit">
+        <div class="menu-card">
+         <img src="mango.jpg" alt="Mango">
+         <h3>Mango</h3>
+         <p>₹200</p>
+         <button onclick="addToCart(1, 'Mango', 200)">Add to Cart</button>
+        </div>
+
+        <div class="menu-card">
+         <img src="apple.jpg" alt="Mango">
+         <h3>Apple</h3>
+         <p>₹300</p>
+         <button onclick="addToCart(2, 'Apple', 300)">Add to Cart</button>
+        </div>
+       
+        <div class="menu-card">
+         <img src="grapics.jpg" alt="Mango">
+         <h3>Grapics</h3>
+         <p>₹250</p>
+         <button onclick="addToCart(3, 'Grapics<', 250)">Add to Cart</button>
+       </div>
+       
+       <div class="menu-card">
+         <img src="pexels-jess-vide-5507731.jpg" alt="Mango">
+         <h3>Papaya</h3>
+         <p>₹100</p>
+         <button onclick="addToCart(4, 'Papaya', 100)">Add to Cart</button>
+       </div>
+       
+          <div class="menu-card">
+         <img src="banan.jpg" alt="Mango">
+         <h3>Banana</h3>
+         <p>₹50</p>
+         <button onclick="addToCart(5, 'Banana', 50)">Add to Cart</button>
+       </div>
+       
+           <div class="menu-card">
+         <img src="orange.jpg" alt="Mango">
+         <h3>Orange</h3>
+         <p>₹300</p>
+         <button onclick="addToCart(6, 'Orange', 300)">Add to Cart</button>
+       </div>
+           <div class="menu-card">
+         <img src="kivi.jpg" alt="Mango">
+         <h3>kivi</h3>
+         <p>₹200</p>
+         <button onclick="addToCart(7, 'kivi', 200)">Add to Cart</button>
+       </div>
+            <div class="menu-card">
+         <img src="staberry.jpg" alt="Mango">
+         <h3>staberry</h3>
+         <p>₹100</p>
+         <button onclick="addToCart(8, 'staberry', 100)">Add to Cart</button>
+       </div>
+
+        <div class="menu-card">
+         <img src="blueberry.jpg" alt="Mango">
+         <h3>Blueberry</h3>
+         <p>₹200</p>
+         <button onclick="addToCart(9, 'Blueberry', 200)">Add to Cart</button>
+       </div>
+    </div>
+  </div>
+    <!-- footer -->
+       <footer class="footer">
+          <div class="footer-container">
+      <div class="footer-box" id="footer-box1">
+        <h3>Address</h3>
+        <p>Near bus stand<br>karur,639001</p>
+      </div>
+      <div class="footer-box">
+        <h3>Opening Hours</h3>
+        <p>Mon–Sat: 11AM – 11PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-box" id="footer-box">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+       <div class="footer-bottom">
+      <p>© Copyright Yummy. All Rights Reserved</p>
+    </div>
+     </footer>
+</body>
+</html>

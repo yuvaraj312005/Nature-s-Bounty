@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="icon" href="icon.jpg">
+      <title>Freshruits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="menu.css">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+      <style>
+        @media (max-width: 500px) {
+            .footer{
+                height: auto; 
+                padding: auto ;
+            }
+        }
+      </style>
+</head>
+<body>
+     <script src="scrept.js"></script> 
+       <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <!-- nav -->
+    <header>
+    <div class="logo">fresh fruits</div>
+     <button class="menu-btn" onclick="toggleMenu()">☰</button>
+     <nav class="nav-links" id="navLinks">
+      <ul>
+        <li><a href="main.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="cart.html" id="cart-icon">🛒 Cart (0)</a></li>
+      </ul>
+    </nav>
+  </header>
+   <!-- contact -->
+     <div class="contact-page" id="contact">
+       <h2>Need Help? Contact Us</h2>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <i class="icon"></i>
+        <h3>Address <i class="fa-solid fa-location-dot"></i></h3>
+        <p>bus stand near,karur</p>
+      </div>
+      <div class="contact-item">
+        <i class="icon"></i>
+        <h3>Call Us<i class="fa-solid fa-phone"></i></h3>
+        <p>+91 1234567890</p>
+      </div>
+      <div class="contact-item">
+        <i class="icon"></i>
+        <h3>Email Us <i class="fa-solid fa-envelope"></i></h3>
+        <p>freshfruits@gmail.com</p>
+      </div>
+      <div class="contact-item">
+        <i class="icon"></i>
+        <h3>Opening Hours <i class="fa-solid fa-clock"></i></h3>
+        <p>Mon–Sat: 11AM – 11PM<br>Sunday: Closed</p>
+      </div>
+    </div>
+     <div class="map">
+      <h3>Find Us on the Map</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2857.5278062671373!2d78.07470250838514!3d10.959625059927744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baa2faff7a23809%3A0x1db24512d32fb312!2sNATIONAL%20PHOTO%20STORE!5e0!3m2!1sen!2sin!4v1757574447343!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+     </div>
+
+     <!-- footer -->
+       <footer class="footer">
+          <div class="footer-container">
+      <div class="footer-box" id="footer-box1">
+        <h3>Address</h3>
+        <p>Near bus stand<br>karur,639001</p>
+      </div>
+      <div class="footer-box">
+        <h3>Opening Hours</h3>
+        <p>Mon–Sat: 11AM – 11PM<br>Sunday: Closed</p>
+      </div>
+      <div class="footer-box" id="footer-box">
+        <h3>Follow Us</h3>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+       <div class="footer-bottom">
+      <p>© Copyright Yummy. All Rights Reserved</p>
+    </div>
+     </footer>
+</body>
+</html>
